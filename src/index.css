@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #050a14;
+  --foreground: #f1f5f9;
+  --surface: #0a1222;
+  --surface-elevated: #0f1a2e;
+  --surface-subtle: #14223b;
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
+  --primary: #06b6d4;
+  --primary-foreground: #03121c;
+  --accent-teal: #14b8a6;
+  --muted-foreground: #94a3b8;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --success: #10b981;
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono, .tabular-nums {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-data {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-border {
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.surface-panel {
+  background-color: #0a1222;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.surface-elevated {
+  background-color: #0e182c;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+/* Custom subtle scrollbars for enterprise console */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2d47;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2b4166;
+}

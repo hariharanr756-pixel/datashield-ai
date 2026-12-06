@@ -1,0 +1,6 @@
+{
+  "name": "DATASHIELD AI",
+  "description": "Intelligent Data Poisoning Detection and Mitigation Framework for Large Language Models. Detect. Defend. Preserve AI Integrity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
